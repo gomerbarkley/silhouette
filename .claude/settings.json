@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\": \"SkySprings Drive reminder: If you revised patent or business docs this session, copy the latest to the Patent / Business folders in Google Drive.\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}
